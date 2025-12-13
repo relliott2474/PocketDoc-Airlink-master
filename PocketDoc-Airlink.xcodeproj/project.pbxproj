@@ -1,0 +1,881 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0100079B1E03763600EC0A10 /* EZ  I_O.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 0100079A1E03763600EC0A10 /* EZ  I_O.pdf */; };
+		0100079D1E03768100EC0A10 /* Inclusion criteria for burn center transfer.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 0100079C1E03768100EC0A10 /* Inclusion criteria for burn center transfer.pdf */; };
+		0100079F1E03771200EC0A10 /* Cricothyroidotomy.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 0100079E1E03771200EC0A10 /* Cricothyroidotomy.pdf */; };
+		010007A11E037D7800EC0A10 /* Trauma Orthopedic.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 010007A01E037D7800EC0A10 /* Trauma Orthopedic.pdf */; };
+		010007A31E037E9200EC0A10 /* ABG Procedure.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 010007A21E037E9200EC0A10 /* ABG Procedure.pdf */; };
+		010007A51E037F1900EC0A10 /* Emergent Umbilical Line Insertion.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 010007A41E037F1900EC0A10 /* Emergent Umbilical Line Insertion.pdf */; };
+		010007A71E03801200EC0A10 /* Femoral Line Cannulation.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 010007A61E03801200EC0A10 /* Femoral Line Cannulation.pdf */; };
+		010007A91E03813700EC0A10 /* Foley Catheter Insertion.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 010007A81E03813700EC0A10 /* Foley Catheter Insertion.pdf */; };
+		010007AD1E03839B00EC0A10 /* Oral Intubation.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 010007AC1E03839B00EC0A10 /* Oral Intubation.pdf */; };
+		010007AF1E03842700EC0A10 /* Tension Pneumothorax.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 010007AE1E03842700EC0A10 /* Tension Pneumothorax.pdf */; };
+		0100106E1E03293900CECCAA /* Medicines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0100106D1E03293900CECCAA /* Medicines.swift */; };
+		010D37DA1D8C62A600FEC796 /* Ketamine Guideline.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 010D37D91D8C62A600FEC796 /* Ketamine Guideline.pdf */; };
+		013B9E6E1DF1FBCA0063EBD2 /* Magnesium Sulfate.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 013B9E6D1DF1FBCA0063EBD2 /* Magnesium Sulfate.pdf */; };
+		013B9E701DF1FC280063EBD2 /* revised Preterm Labor.pdf may 2016.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 013B9E6F1DF1FC280063EBD2 /* revised Preterm Labor.pdf may 2016.pdf */; };
+		013B9E721DF1FC550063EBD2 /* Maternal General Guidelines.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 013B9E711DF1FC550063EBD2 /* Maternal General Guidelines.pdf */; };
+		015AAEDE1E5CB72D008F0689 /* Ride along Policy revised.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 015AAEDD1E5CB72D008F0689 /* Ride along Policy revised.pdf */; };
+		015AAEE01E5CB7D1008F0689 /* Hazmat Transport.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 015AAEDF1E5CB7D1008F0689 /* Hazmat Transport.pdf */; };
+		015AAEE21E5CB818008F0689 /* Death in field guideline.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 015AAEE11E5CB818008F0689 /* Death in field guideline.pdf */; };
+		015AAEE41E5CB83A008F0689 /* Dangerous patient.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 015AAEE31E5CB83A008F0689 /* Dangerous patient.pdf */; };
+		015AAEE61E5CB854008F0689 /* Acute Coronary Syndrome.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 015AAEE51E5CB854008F0689 /* Acute Coronary Syndrome.pdf */; };
+		015AAEE81E5CBB34008F0689 /* Revised High Risk OB May 2016.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 015AAEE71E5CBB34008F0689 /* Revised High Risk OB May 2016.pdf */; };
+		015DD1071D920A06002F1D97 /* Adult RSI-new.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 015DD1061D920A06002F1D97 /* Adult RSI-new.pdf */; };
+		017599B41E94120B008E4C15 /* CalcViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 017599B31E94120B008E4C15 /* CalcViewController.swift */; };
+		019419541D1AF9B0003A9618 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 019419531D1AF9B0003A9618 /* LaunchScreen.storyboard */; };
+		01A093C71E24194E00E932D9 /* St Charles Anticoagulation Reversal.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01A093C61E24194E00E932D9 /* St Charles Anticoagulation Reversal.pdf */; };
+		01C282371D888D5B00110337 /* Multiple Patient Incident.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282361D888D5B00110337 /* Multiple Patient Incident.pdf */; };
+		01C2823A1D888F6000110337 /* Abdominal Trauma.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282391D888F6000110337 /* Abdominal Trauma.pdf */; };
+		01C282461D888F6D00110337 /* Amputation.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2823B1D888F6D00110337 /* Amputation.pdf */; };
+		01C282471D888F6D00110337 /* Blood Transfusion Protocol.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2823C1D888F6D00110337 /* Blood Transfusion Protocol.pdf */; };
+		01C282481D888F6D00110337 /* Burn protocol- Adult.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2823D1D888F6D00110337 /* Burn protocol- Adult.pdf */; };
+		01C282491D888F6D00110337 /* Eye Trauma.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2823E1D888F6D00110337 /* Eye Trauma.pdf */; };
+		01C2824A1D888F6D00110337 /* Facial trauma.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2823F1D888F6D00110337 /* Facial trauma.pdf */; };
+		01C2824B1D888F6D00110337 /* General Trauma Management.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282401D888F6D00110337 /* General Trauma Management.pdf */; };
+		01C2824C1D888F6D00110337 /* Head Injury Protocol.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282411D888F6D00110337 /* Head Injury Protocol.pdf */; };
+		01C2824D1D888F6D00110337 /* Spinal Cord Injury.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282421D888F6D00110337 /* Spinal Cord Injury.pdf */; };
+		01C2824E1D888F6D00110337 /* Spinal Immobilization-Interfacility.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282431D888F6D00110337 /* Spinal Immobilization-Interfacility.pdf */; };
+		01C282501D888F6D00110337 /* TXA Bleeding control in the trauma patient.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282451D888F6D00110337 /* TXA Bleeding control in the trauma patient.pdf */; };
+		01C282531D888FBD00110337 /* DKA adults.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282521D888FBD00110337 /* DKA adults.pdf */; };
+		01C2828F1D888FC900110337 /* Abdominal Pain not related to pregnancy or trauma.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282541D888FC900110337 /* Abdominal Pain not related to pregnancy or trauma.pdf */; };
+		01C282911D888FC900110337 /* Air vs ground Algorhithm.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282561D888FC900110337 /* Air vs ground Algorhithm.pdf */; };
+		01C282921D888FC900110337 /* Altered Mental Status.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282571D888FC900110337 /* Altered Mental Status.pdf */; };
+		01C282931D888FC900110337 /* Anaphylaxis Adult.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282581D888FC900110337 /* Anaphylaxis Adult.pdf */; };
+		01C282941D888FC900110337 /* Aortic Dissection.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282591D888FC900110337 /* Aortic Dissection.pdf */; };
+		01C282951D888FC900110337 /* Asthma - Adult.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2825A1D888FC900110337 /* Asthma - Adult.pdf */; };
+		01C282961D888FC900110337 /* Blood Products TXA.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2825B1D888FC900110337 /* Blood Products TXA.pdf */; };
+		01C282971D888FC900110337 /* Blood protocol.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2825C1D888FC900110337 /* Blood protocol.pdf */; };
+		01C282981D888FC900110337 /* Childbirth Abnormal Delivery.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2825D1D888FC900110337 /* Childbirth Abnormal Delivery.pdf */; };
+		01C282991D888FC900110337 /* Childbirth Normal Delivery.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2825E1D888FC900110337 /* Childbirth Normal Delivery.pdf */; };
+		01C2829A1D888FC900110337 /* CVA Stroke one.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2825F1D888FC900110337 /* CVA Stroke one.pdf */; };
+		01C2829B1D888FC900110337 /* CVA Stroke one(2).pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282601D888FC900110337 /* CVA Stroke one(2).pdf */; };
+		01C2829F1D888FC900110337 /* Epiglottis and croup.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282641D888FC900110337 /* Epiglottis and croup.pdf */; };
+		01C282A01D888FC900110337 /* Escharotomy guideline.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282651D888FC900110337 /* Escharotomy guideline.pdf */; };
+		01C282A11D888FC900110337 /* External Jugular Cannulation.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282661D888FC900110337 /* External Jugular Cannulation.pdf */; };
+		01C282A21D888FC900110337 /* Frostbite.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282671D888FC900110337 /* Frostbite.pdf */; };
+		01C282A31D888FC900110337 /* General Overdose.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282681D888FC900110337 /* General Overdose.pdf */; };
+		01C282A51D888FC900110337 /* Hyperkalemia protocol.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2826A1D888FC900110337 /* Hyperkalemia protocol.pdf */; };
+		01C282A61D888FC900110337 /* Hypertension not related to pregnancy.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2826B1D888FC900110337 /* Hypertension not related to pregnancy.pdf */; };
+		01C282A71D888FC900110337 /* Hyperthermia.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2826C1D888FC900110337 /* Hyperthermia.pdf */; };
+		01C282A81D888FC900110337 /* Hypoglycemia.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2826D1D888FC900110337 /* Hypoglycemia.pdf */; };
+		01C282A91D888FC900110337 /* Hypothermia.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2826E1D888FC900110337 /* Hypothermia.pdf */; };
+		01C282AA1D888FC900110337 /* ICH.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2826F1D888FC900110337 /* ICH.pdf */; };
+		01C282AB1D888FC900110337 /* Insulin.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282701D888FC900110337 /* Insulin.pdf */; };
+		01C282AC1D888FC900110337 /* Istat Guidelines.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282711D888FC900110337 /* Istat Guidelines.pdf */; };
+		01C282AD1D888FC900110337 /* Mucosal Atomizer Device.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282721D888FC900110337 /* Mucosal Atomizer Device.pdf */; };
+		01C282AE1D888FC900110337 /* Narcotics and Opiates.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282731D888FC900110337 /* Narcotics and Opiates.pdf */; };
+		01C282AF1D888FC900110337 /* Pediatirc Blood Loss, Shock Protocol.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282741D888FC900110337 /* Pediatirc Blood Loss, Shock Protocol.pdf */; };
+		01C282B01D888FC900110337 /* Pediatric Anaphylaxis.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282751D888FC900110337 /* Pediatric Anaphylaxis.pdf */; };
+		01C282B11D888FC900110337 /* Pediatric Asthma.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282761D888FC900110337 /* Pediatric Asthma.pdf */; };
+		01C282B21D888FC900110337 /* Pediatric DKA Protocol.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282771D888FC900110337 /* Pediatric DKA Protocol.pdf */; };
+		01C282B31D888FC900110337 /* Pediatric Fluid Maintenance.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282781D888FC900110337 /* Pediatric Fluid Maintenance.pdf */; };
+		01C282B41D888FC900110337 /* Pediatric Head Injury.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282791D888FC900110337 /* Pediatric Head Injury.pdf */; };
+		01C282B51D888FC900110337 /* Pediatric RSI.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2827A1D888FC900110337 /* Pediatric RSI.pdf */; };
+		01C282B61D888FC900110337 /* Pediatric Sedation for Intubated Patients.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2827B1D888FC900110337 /* Pediatric Sedation for Intubated Patients.pdf */; };
+		01C282B71D888FC900110337 /* Pediatric Seizures.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2827C1D888FC900110337 /* Pediatric Seizures.pdf */; };
+		01C282B81D888FC900110337 /* Pediatric Sepsis, Meningitis.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2827D1D888FC900110337 /* Pediatric Sepsis, Meningitis.pdf */; };
+		01C282B91D888FC900110337 /* Peds Burn.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2827E1D888FC900110337 /* Peds Burn.pdf */; };
+		01C282BA1D888FC900110337 /* PEEP Reccs.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2827F1D888FC900110337 /* PEEP Reccs.pdf */; };
+		01C282BB1D888FC900110337 /* Platelets During Transport.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282801D888FC900110337 /* Platelets During Transport.pdf */; };
+		01C282BC1D888FC900110337 /* Postpartum Hemorrhage.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282811D888FC900110337 /* Postpartum Hemorrhage.pdf */; };
+		01C282BD1D888FC900110337 /* Pregnancy Induced Hypertension.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282821D888FC900110337 /* Pregnancy Induced Hypertension.pdf */; };
+		01C282BE1D888FC900110337 /* Refusal of care guideline.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282831D888FC900110337 /* Refusal of care guideline.pdf */; };
+		01C282BF1D888FC900110337 /* Rhabdomyolysis.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282841D888FC900110337 /* Rhabdomyolysis.pdf */; };
+		01C282C01D888FC900110337 /* Sedation guideline.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282851D888FC900110337 /* Sedation guideline.pdf */; };
+		01C282C11D888FC900110337 /* Seizure  Adult.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282861D888FC900110337 /* Seizure  Adult.pdf */; };
+		01C282C21D888FC900110337 /* Adult Sepsis.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282871D888FC900110337 /* Adult Sepsis.pdf */; };
+		01C282C31D888FC900110337 /* Shock.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282881D888FC900110337 /* Shock.pdf */; };
+		01C282C41D888FC900110337 /* Snakebite Protocol.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C282891D888FC900110337 /* Snakebite Protocol.pdf */; };
+		01C282C51D888FC900110337 /* Syncope.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2828A1D888FC900110337 /* Syncope.pdf */; };
+		01C282C61D888FC900110337 /* Terbutaline Sulfate Protocol.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2828B1D888FC900110337 /* Terbutaline Sulfate Protocol.pdf */; };
+		01C282C71D888FC900110337 /* Therapeutic Hypothermia.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2828C1D888FC900110337 /* Therapeutic Hypothermia.pdf */; };
+		01C282C81D888FC900110337 /* Tylenol Overdose.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2828D1D888FC900110337 /* Tylenol Overdose.pdf */; };
+		01C282C91D888FC900110337 /* Vaginal Bleeding.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 01C2828E1D888FC900110337 /* Vaginal Bleeding.pdf */; };
+		01D5101D1D41370A00803366 /* RoundButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01D5101C1D41370A00803366 /* RoundButton.swift */; };
+		01DFE8DC1D43DFC600BDCDB1 /* ArticleButtonViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01DFE8DB1D43DFC600BDCDB1 /* ArticleButtonViewController.swift */; };
+		01DFE8DE1D45761800BDCDB1 /* ArticleTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01DFE8DD1D45761800BDCDB1 /* ArticleTableViewCell.swift */; };
+		01EEC4C21D5A5C540064497F /* heli_vert.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 01EEC4C11D5A5C540064497F /* heli_vert.jpg */; };
+		BD3A194A1D14935300A3FF80 /* Header Airlink.png in Resources */ = {isa = PBXBuildFile; fileRef = BD3A19491D14935300A3FF80 /* Header Airlink.png */; };
+		BD4363D61D829A57008E30FF /* Femoral ABG Procedure .pdf in Resources */ = {isa = PBXBuildFile; fileRef = BD4363D51D829A57008E30FF /* Femoral ABG Procedure .pdf */; };
+		BD4363DE1D829D18008E30FF /* Needle Cricothyroidotomy.pdf in Resources */ = {isa = PBXBuildFile; fileRef = BD4363DD1D829D18008E30FF /* Needle Cricothyroidotomy.pdf */; };
+		BD4363E01D82A5F9008E30FF /* Open Pneumothorax Procedure.pdf in Resources */ = {isa = PBXBuildFile; fileRef = BD4363DF1D82A5F9008E30FF /* Open Pneumothorax Procedure.pdf */; };
+		BD4363E21D82A672008E30FF /* Pelvic Fracture Stablization.pdf in Resources */ = {isa = PBXBuildFile; fileRef = BD4363E11D82A672008E30FF /* Pelvic Fracture Stablization.pdf */; };
+		BD68A04A1D13266100DF536D /* Airlink.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = BD68A0481D13266100DF536D /* Airlink.xcdatamodeld */; };
+		BD68A04C1D132A6700DF536D /* ArticleTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD68A04B1D132A6700DF536D /* ArticleTableViewController.swift */; };
+		BD68A04E1D132C2900DF536D /* ArticleViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD68A04D1D132C2900DF536D /* ArticleViewController.swift */; };
+		BD68A0501D13333600DF536D /* MedicineTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD68A04F1D13333600DF536D /* MedicineTableViewController.swift */; };
+		BD68A0521D13334B00DF536D /* MedicineViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD68A0511D13334B00DF536D /* MedicineViewController.swift */; };
+		BD68A0651D133B1500DF536D /* pdf List.plist in Resources */ = {isa = PBXBuildFile; fileRef = BD68A0591D133B1500DF536D /* pdf List.plist */; };
+		BD68A06D1D13548600DF536D /* Meds List.plist in Resources */ = {isa = PBXBuildFile; fileRef = BD68A06C1D13548600DF536D /* Meds List.plist */; };
+		BD68A06F1D1372AF00DF536D /* thickLine@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = BD68A06E1D1372AF00DF536D /* thickLine@2x.png */; };
+		BD83CDE61D01F880004A756C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BD83CDE41D01F880004A756C /* Main.storyboard */; };
+		BD83CDE81D01F880004A756C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BD83CDE71D01F880004A756C /* Assets.xcassets */; };
+		BD83CDF31D01F90C004A756C /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD83CDF21D01F90C004A756C /* DataManager.swift */; };
+		BD83CDF51D01F930004A756C /* MedicinesTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD83CDF41D01F930004A756C /* MedicinesTableViewCell.swift */; };
+		BD83CDF71D01F93C004A756C /* NotesTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD83CDF61D01F93C004A756C /* NotesTableViewController.swift */; };
+		BD83CDF91D01F948004A756C /* NotesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD83CDF81D01F948004A756C /* NotesViewController.swift */; };
+		BD83CDFB1D01F96E004A756C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD83CDFA1D01F96E004A756C /* AppDelegate.swift */; };
+		BD83CDFD1D01F978004A756C /* ButtonViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD83CDFC1D01F978004A756C /* ButtonViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0100079A1E03763600EC0A10 /* EZ  I_O.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "EZ  I_O.pdf"; sourceTree = "<group>"; };
+		0100079C1E03768100EC0A10 /* Inclusion criteria for burn center transfer.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Inclusion criteria for burn center transfer.pdf"; sourceTree = "<group>"; };
+		0100079E1E03771200EC0A10 /* Cricothyroidotomy.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Cricothyroidotomy.pdf; sourceTree = "<group>"; };
+		010007A01E037D7800EC0A10 /* Trauma Orthopedic.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Trauma Orthopedic.pdf"; sourceTree = "<group>"; };
+		010007A21E037E9200EC0A10 /* ABG Procedure.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "ABG Procedure.pdf"; sourceTree = "<group>"; };
+		010007A41E037F1900EC0A10 /* Emergent Umbilical Line Insertion.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Emergent Umbilical Line Insertion.pdf"; sourceTree = "<group>"; };
+		010007A61E03801200EC0A10 /* Femoral Line Cannulation.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Femoral Line Cannulation.pdf"; sourceTree = "<group>"; };
+		010007A81E03813700EC0A10 /* Foley Catheter Insertion.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Foley Catheter Insertion.pdf"; sourceTree = "<group>"; };
+		010007AC1E03839B00EC0A10 /* Oral Intubation.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Oral Intubation.pdf"; sourceTree = "<group>"; };
+		010007AE1E03842700EC0A10 /* Tension Pneumothorax.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Tension Pneumothorax.pdf"; sourceTree = "<group>"; };
+		0100106D1E03293900CECCAA /* Medicines.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Medicines.swift; sourceTree = "<group>"; };
+		010D37D91D8C62A600FEC796 /* Ketamine Guideline.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Ketamine Guideline.pdf"; sourceTree = "<group>"; };
+		013B9E6D1DF1FBCA0063EBD2 /* Magnesium Sulfate.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Magnesium Sulfate.pdf"; sourceTree = "<group>"; };
+		013B9E6F1DF1FC280063EBD2 /* revised Preterm Labor.pdf may 2016.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "revised Preterm Labor.pdf may 2016.pdf"; sourceTree = "<group>"; };
+		013B9E711DF1FC550063EBD2 /* Maternal General Guidelines.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Maternal General Guidelines.pdf"; sourceTree = "<group>"; };
+		015AAEDD1E5CB72D008F0689 /* Ride along Policy revised.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Ride along Policy revised.pdf"; sourceTree = "<group>"; };
+		015AAEDF1E5CB7D1008F0689 /* Hazmat Transport.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Hazmat Transport.pdf"; sourceTree = "<group>"; };
+		015AAEE11E5CB818008F0689 /* Death in field guideline.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Death in field guideline.pdf"; sourceTree = "<group>"; };
+		015AAEE31E5CB83A008F0689 /* Dangerous patient.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Dangerous patient.pdf"; sourceTree = "<group>"; };
+		015AAEE51E5CB854008F0689 /* Acute Coronary Syndrome.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Acute Coronary Syndrome.pdf"; sourceTree = "<group>"; };
+		015AAEE71E5CBB34008F0689 /* Revised High Risk OB May 2016.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Revised High Risk OB May 2016.pdf"; sourceTree = "<group>"; };
+		015DD1061D920A06002F1D97 /* Adult RSI-new.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Adult RSI-new.pdf"; sourceTree = "<group>"; };
+		017599B31E94120B008E4C15 /* CalcViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CalcViewController.swift; sourceTree = "<group>"; };
+		019419531D1AF9B0003A9618 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = ../LaunchScreen.storyboard; sourceTree = "<group>"; };
+		01A093C61E24194E00E932D9 /* St Charles Anticoagulation Reversal.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "St Charles Anticoagulation Reversal.pdf"; sourceTree = "<group>"; };
+		01C282361D888D5B00110337 /* Multiple Patient Incident.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Multiple Patient Incident.pdf"; sourceTree = "<group>"; };
+		01C282391D888F6000110337 /* Abdominal Trauma.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Abdominal Trauma.pdf"; sourceTree = "<group>"; };
+		01C2823B1D888F6D00110337 /* Amputation.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Amputation.pdf; sourceTree = "<group>"; };
+		01C2823C1D888F6D00110337 /* Blood Transfusion Protocol.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Blood Transfusion Protocol.pdf"; sourceTree = "<group>"; };
+		01C2823D1D888F6D00110337 /* Burn protocol- Adult.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Burn protocol- Adult.pdf"; sourceTree = "<group>"; };
+		01C2823E1D888F6D00110337 /* Eye Trauma.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Eye Trauma.pdf"; sourceTree = "<group>"; };
+		01C2823F1D888F6D00110337 /* Facial trauma.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Facial trauma.pdf"; sourceTree = "<group>"; };
+		01C282401D888F6D00110337 /* General Trauma Management.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "General Trauma Management.pdf"; sourceTree = "<group>"; };
+		01C282411D888F6D00110337 /* Head Injury Protocol.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Head Injury Protocol.pdf"; sourceTree = "<group>"; };
+		01C282421D888F6D00110337 /* Spinal Cord Injury.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Spinal Cord Injury.pdf"; sourceTree = "<group>"; };
+		01C282431D888F6D00110337 /* Spinal Immobilization-Interfacility.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Spinal Immobilization-Interfacility.pdf"; sourceTree = "<group>"; };
+		01C282451D888F6D00110337 /* TXA Bleeding control in the trauma patient.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "TXA Bleeding control in the trauma patient.pdf"; sourceTree = "<group>"; };
+		01C282521D888FBD00110337 /* DKA adults.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "DKA adults.pdf"; sourceTree = "<group>"; };
+		01C282541D888FC900110337 /* Abdominal Pain not related to pregnancy or trauma.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Abdominal Pain not related to pregnancy or trauma.pdf"; sourceTree = "<group>"; };
+		01C282561D888FC900110337 /* Air vs ground Algorhithm.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Air vs ground Algorhithm.pdf"; sourceTree = "<group>"; };
+		01C282571D888FC900110337 /* Altered Mental Status.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Altered Mental Status.pdf"; sourceTree = "<group>"; };
+		01C282581D888FC900110337 /* Anaphylaxis Adult.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Anaphylaxis Adult.pdf"; sourceTree = "<group>"; };
+		01C282591D888FC900110337 /* Aortic Dissection.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Aortic Dissection.pdf"; sourceTree = "<group>"; };
+		01C2825A1D888FC900110337 /* Asthma - Adult.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Asthma - Adult.pdf"; sourceTree = "<group>"; };
+		01C2825B1D888FC900110337 /* Blood Products TXA.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Blood Products TXA.pdf"; sourceTree = "<group>"; };
+		01C2825C1D888FC900110337 /* Blood protocol.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Blood protocol.pdf"; sourceTree = "<group>"; };
+		01C2825D1D888FC900110337 /* Childbirth Abnormal Delivery.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Childbirth Abnormal Delivery.pdf"; sourceTree = "<group>"; };
+		01C2825E1D888FC900110337 /* Childbirth Normal Delivery.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Childbirth Normal Delivery.pdf"; sourceTree = "<group>"; };
+		01C2825F1D888FC900110337 /* CVA Stroke one.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "CVA Stroke one.pdf"; sourceTree = "<group>"; };
+		01C282601D888FC900110337 /* CVA Stroke one(2).pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "CVA Stroke one(2).pdf"; sourceTree = "<group>"; };
+		01C282641D888FC900110337 /* Epiglottis and croup.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Epiglottis and croup.pdf"; sourceTree = "<group>"; };
+		01C282651D888FC900110337 /* Escharotomy guideline.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Escharotomy guideline.pdf"; sourceTree = "<group>"; };
+		01C282661D888FC900110337 /* External Jugular Cannulation.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "External Jugular Cannulation.pdf"; sourceTree = "<group>"; };
+		01C282671D888FC900110337 /* Frostbite.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Frostbite.pdf; sourceTree = "<group>"; };
+		01C282681D888FC900110337 /* General Overdose.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "General Overdose.pdf"; sourceTree = "<group>"; };
+		01C2826A1D888FC900110337 /* Hyperkalemia protocol.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Hyperkalemia protocol.pdf"; sourceTree = "<group>"; };
+		01C2826B1D888FC900110337 /* Hypertension not related to pregnancy.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Hypertension not related to pregnancy.pdf"; sourceTree = "<group>"; };
+		01C2826C1D888FC900110337 /* Hyperthermia.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Hyperthermia.pdf; sourceTree = "<group>"; };
+		01C2826D1D888FC900110337 /* Hypoglycemia.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Hypoglycemia.pdf; sourceTree = "<group>"; };
+		01C2826E1D888FC900110337 /* Hypothermia.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Hypothermia.pdf; sourceTree = "<group>"; };
+		01C2826F1D888FC900110337 /* ICH.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = ICH.pdf; sourceTree = "<group>"; };
+		01C282701D888FC900110337 /* Insulin.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Insulin.pdf; sourceTree = "<group>"; };
+		01C282711D888FC900110337 /* Istat Guidelines.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Istat Guidelines.pdf"; sourceTree = "<group>"; };
+		01C282721D888FC900110337 /* Mucosal Atomizer Device.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Mucosal Atomizer Device.pdf"; sourceTree = "<group>"; };
+		01C282731D888FC900110337 /* Narcotics and Opiates.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Narcotics and Opiates.pdf"; sourceTree = "<group>"; };
+		01C282741D888FC900110337 /* Pediatirc Blood Loss, Shock Protocol.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pediatirc Blood Loss, Shock Protocol.pdf"; sourceTree = "<group>"; };
+		01C282751D888FC900110337 /* Pediatric Anaphylaxis.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pediatric Anaphylaxis.pdf"; sourceTree = "<group>"; };
+		01C282761D888FC900110337 /* Pediatric Asthma.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pediatric Asthma.pdf"; sourceTree = "<group>"; };
+		01C282771D888FC900110337 /* Pediatric DKA Protocol.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pediatric DKA Protocol.pdf"; sourceTree = "<group>"; };
+		01C282781D888FC900110337 /* Pediatric Fluid Maintenance.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pediatric Fluid Maintenance.pdf"; sourceTree = "<group>"; };
+		01C282791D888FC900110337 /* Pediatric Head Injury.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pediatric Head Injury.pdf"; sourceTree = "<group>"; };
+		01C2827A1D888FC900110337 /* Pediatric RSI.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pediatric RSI.pdf"; sourceTree = "<group>"; };
+		01C2827B1D888FC900110337 /* Pediatric Sedation for Intubated Patients.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pediatric Sedation for Intubated Patients.pdf"; sourceTree = "<group>"; };
+		01C2827C1D888FC900110337 /* Pediatric Seizures.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pediatric Seizures.pdf"; sourceTree = "<group>"; };
+		01C2827D1D888FC900110337 /* Pediatric Sepsis, Meningitis.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pediatric Sepsis, Meningitis.pdf"; sourceTree = "<group>"; };
+		01C2827E1D888FC900110337 /* Peds Burn.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Peds Burn.pdf"; sourceTree = "<group>"; };
+		01C2827F1D888FC900110337 /* PEEP Reccs.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "PEEP Reccs.pdf"; sourceTree = "<group>"; };
+		01C282801D888FC900110337 /* Platelets During Transport.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Platelets During Transport.pdf"; sourceTree = "<group>"; };
+		01C282811D888FC900110337 /* Postpartum Hemorrhage.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Postpartum Hemorrhage.pdf"; sourceTree = "<group>"; };
+		01C282821D888FC900110337 /* Pregnancy Induced Hypertension.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pregnancy Induced Hypertension.pdf"; sourceTree = "<group>"; };
+		01C282831D888FC900110337 /* Refusal of care guideline.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Refusal of care guideline.pdf"; sourceTree = "<group>"; };
+		01C282841D888FC900110337 /* Rhabdomyolysis.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Rhabdomyolysis.pdf; sourceTree = "<group>"; };
+		01C282851D888FC900110337 /* Sedation guideline.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Sedation guideline.pdf"; sourceTree = "<group>"; };
+		01C282861D888FC900110337 /* Seizure  Adult.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Seizure  Adult.pdf"; sourceTree = "<group>"; };
+		01C282871D888FC900110337 /* Adult Sepsis.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Adult Sepsis.pdf"; sourceTree = "<group>"; };
+		01C282881D888FC900110337 /* Shock.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Shock.pdf; sourceTree = "<group>"; };
+		01C282891D888FC900110337 /* Snakebite Protocol.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Snakebite Protocol.pdf"; sourceTree = "<group>"; };
+		01C2828A1D888FC900110337 /* Syncope.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Syncope.pdf; sourceTree = "<group>"; };
+		01C2828B1D888FC900110337 /* Terbutaline Sulfate Protocol.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Terbutaline Sulfate Protocol.pdf"; sourceTree = "<group>"; };
+		01C2828C1D888FC900110337 /* Therapeutic Hypothermia.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Therapeutic Hypothermia.pdf"; sourceTree = "<group>"; };
+		01C2828D1D888FC900110337 /* Tylenol Overdose.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Tylenol Overdose.pdf"; sourceTree = "<group>"; };
+		01C2828E1D888FC900110337 /* Vaginal Bleeding.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Vaginal Bleeding.pdf"; sourceTree = "<group>"; };
+		01D5101C1D41370A00803366 /* RoundButton.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RoundButton.swift; sourceTree = "<group>"; };
+		01DFE8DB1D43DFC600BDCDB1 /* ArticleButtonViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ArticleButtonViewController.swift; sourceTree = "<group>"; };
+		01DFE8DD1D45761800BDCDB1 /* ArticleTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ArticleTableViewCell.swift; sourceTree = "<group>"; };
+		01EEC4C11D5A5C540064497F /* heli_vert.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = heli_vert.jpg; sourceTree = "<group>"; };
+		9CC45DD925AAB657000D7CF2 /* PocketDoc-Airlink.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "PocketDoc-Airlink.entitlements"; sourceTree = "<group>"; };
+		BD3A19491D14935300A3FF80 /* Header Airlink.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Header Airlink.png"; sourceTree = "<group>"; };
+		BD4363D51D829A57008E30FF /* Femoral ABG Procedure .pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Femoral ABG Procedure .pdf"; sourceTree = "<group>"; };
+		BD4363DD1D829D18008E30FF /* Needle Cricothyroidotomy.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Needle Cricothyroidotomy.pdf"; sourceTree = "<group>"; };
+		BD4363DF1D82A5F9008E30FF /* Open Pneumothorax Procedure.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Open Pneumothorax Procedure.pdf"; sourceTree = "<group>"; };
+		BD4363E11D82A672008E30FF /* Pelvic Fracture Stablization.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Pelvic Fracture Stablization.pdf"; sourceTree = "<group>"; };
+		BD68A0491D13266100DF536D /* Airlink.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Airlink.xcdatamodel; sourceTree = "<group>"; };
+		BD68A04B1D132A6700DF536D /* ArticleTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ArticleTableViewController.swift; sourceTree = "<group>"; };
+		BD68A04D1D132C2900DF536D /* ArticleViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ArticleViewController.swift; sourceTree = "<group>"; };
+		BD68A04F1D13333600DF536D /* MedicineTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MedicineTableViewController.swift; sourceTree = "<group>"; };
+		BD68A0511D13334B00DF536D /* MedicineViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MedicineViewController.swift; sourceTree = "<group>"; };
+		BD68A0591D133B1500DF536D /* pdf List.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "pdf List.plist"; sourceTree = "<group>"; };
+		BD68A06C1D13548600DF536D /* Meds List.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "Meds List.plist"; sourceTree = "<group>"; };
+		BD68A06E1D1372AF00DF536D /* thickLine@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "thickLine@2x.png"; sourceTree = "<group>"; };
+		BD83CDDD1D01F87F004A756C /* PocketDoc-Airlink.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "PocketDoc-Airlink.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD83CDE51D01F880004A756C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		BD83CDE71D01F880004A756C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BD83CDEC1D01F880004A756C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BD83CDF21D01F90C004A756C /* DataManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
+		BD83CDF41D01F930004A756C /* MedicinesTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MedicinesTableViewCell.swift; sourceTree = "<group>"; };
+		BD83CDF61D01F93C004A756C /* NotesTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NotesTableViewController.swift; sourceTree = "<group>"; };
+		BD83CDF81D01F948004A756C /* NotesViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NotesViewController.swift; sourceTree = "<group>"; };
+		BD83CDFA1D01F96E004A756C /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BD83CDFC1D01F978004A756C /* ButtonViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ButtonViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BD83CDDA1D01F87F004A756C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		013B9E6C1DF1FB590063EBD2 /* OB Files */ = {
+			isa = PBXGroup;
+			children = (
+				01C2825D1D888FC900110337 /* Childbirth Abnormal Delivery.pdf */,
+				01C2825E1D888FC900110337 /* Childbirth Normal Delivery.pdf */,
+				013B9E6D1DF1FBCA0063EBD2 /* Magnesium Sulfate.pdf */,
+				013B9E711DF1FC550063EBD2 /* Maternal General Guidelines.pdf */,
+				01C282811D888FC900110337 /* Postpartum Hemorrhage.pdf */,
+				01C282821D888FC900110337 /* Pregnancy Induced Hypertension.pdf */,
+				013B9E6F1DF1FC280063EBD2 /* revised Preterm Labor.pdf may 2016.pdf */,
+				015AAEE71E5CBB34008F0689 /* Revised High Risk OB May 2016.pdf */,
+				01C2828B1D888FC900110337 /* Terbutaline Sulfate Protocol.pdf */,
+				01C2828E1D888FC900110337 /* Vaginal Bleeding.pdf */,
+			);
+			name = "OB Files";
+			sourceTree = "<group>";
+		};
+		01C282381D888F4500110337 /* Trauma Guides */ = {
+			isa = PBXGroup;
+			children = (
+				0100079C1E03768100EC0A10 /* Inclusion criteria for burn center transfer.pdf */,
+				01C282391D888F6000110337 /* Abdominal Trauma.pdf */,
+				01C2823B1D888F6D00110337 /* Amputation.pdf */,
+				01C2823C1D888F6D00110337 /* Blood Transfusion Protocol.pdf */,
+				01C2823D1D888F6D00110337 /* Burn protocol- Adult.pdf */,
+				01C2823E1D888F6D00110337 /* Eye Trauma.pdf */,
+				01C2823F1D888F6D00110337 /* Facial trauma.pdf */,
+				01C282401D888F6D00110337 /* General Trauma Management.pdf */,
+				01C282411D888F6D00110337 /* Head Injury Protocol.pdf */,
+				01C282421D888F6D00110337 /* Spinal Cord Injury.pdf */,
+				01C282431D888F6D00110337 /* Spinal Immobilization-Interfacility.pdf */,
+				010007A01E037D7800EC0A10 /* Trauma Orthopedic.pdf */,
+				01C282451D888F6D00110337 /* TXA Bleeding control in the trauma patient.pdf */,
+			);
+			name = "Trauma Guides";
+			sourceTree = "<group>";
+		};
+		01C282511D888FB000110337 /* Medical */ = {
+			isa = PBXGroup;
+			children = (
+				015DD1061D920A06002F1D97 /* Adult RSI-new.pdf */,
+				01C282521D888FBD00110337 /* DKA adults.pdf */,
+				01C282541D888FC900110337 /* Abdominal Pain not related to pregnancy or trauma.pdf */,
+				015AAEE51E5CB854008F0689 /* Acute Coronary Syndrome.pdf */,
+				01C282561D888FC900110337 /* Air vs ground Algorhithm.pdf */,
+				01C282571D888FC900110337 /* Altered Mental Status.pdf */,
+				01C282581D888FC900110337 /* Anaphylaxis Adult.pdf */,
+				01C282591D888FC900110337 /* Aortic Dissection.pdf */,
+				01C2825A1D888FC900110337 /* Asthma - Adult.pdf */,
+				01C2825B1D888FC900110337 /* Blood Products TXA.pdf */,
+				01C2825C1D888FC900110337 /* Blood protocol.pdf */,
+				01C2825F1D888FC900110337 /* CVA Stroke one.pdf */,
+				01C282601D888FC900110337 /* CVA Stroke one(2).pdf */,
+				015AAEE31E5CB83A008F0689 /* Dangerous patient.pdf */,
+				015AAEE11E5CB818008F0689 /* Death in field guideline.pdf */,
+				01C282641D888FC900110337 /* Epiglottis and croup.pdf */,
+				01C282671D888FC900110337 /* Frostbite.pdf */,
+				01C282681D888FC900110337 /* General Overdose.pdf */,
+				015AAEDF1E5CB7D1008F0689 /* Hazmat Transport.pdf */,
+				01C2826A1D888FC900110337 /* Hyperkalemia protocol.pdf */,
+				01C2826B1D888FC900110337 /* Hypertension not related to pregnancy.pdf */,
+				01C2826C1D888FC900110337 /* Hyperthermia.pdf */,
+				01C2826D1D888FC900110337 /* Hypoglycemia.pdf */,
+				01C2826E1D888FC900110337 /* Hypothermia.pdf */,
+				01C2826F1D888FC900110337 /* ICH.pdf */,
+				01C282701D888FC900110337 /* Insulin.pdf */,
+				01C282711D888FC900110337 /* Istat Guidelines.pdf */,
+				010D37D91D8C62A600FEC796 /* Ketamine Guideline.pdf */,
+				01C282721D888FC900110337 /* Mucosal Atomizer Device.pdf */,
+				01C282731D888FC900110337 /* Narcotics and Opiates.pdf */,
+				01C282741D888FC900110337 /* Pediatirc Blood Loss, Shock Protocol.pdf */,
+				01C282751D888FC900110337 /* Pediatric Anaphylaxis.pdf */,
+				01C282761D888FC900110337 /* Pediatric Asthma.pdf */,
+				01C282771D888FC900110337 /* Pediatric DKA Protocol.pdf */,
+				01C282781D888FC900110337 /* Pediatric Fluid Maintenance.pdf */,
+				01C282791D888FC900110337 /* Pediatric Head Injury.pdf */,
+				01C2827A1D888FC900110337 /* Pediatric RSI.pdf */,
+				01C2827B1D888FC900110337 /* Pediatric Sedation for Intubated Patients.pdf */,
+				01C2827C1D888FC900110337 /* Pediatric Seizures.pdf */,
+				01C2827D1D888FC900110337 /* Pediatric Sepsis, Meningitis.pdf */,
+				01C2827E1D888FC900110337 /* Peds Burn.pdf */,
+				01C2827F1D888FC900110337 /* PEEP Reccs.pdf */,
+				01C282801D888FC900110337 /* Platelets During Transport.pdf */,
+				01C282831D888FC900110337 /* Refusal of care guideline.pdf */,
+				015AAEDD1E5CB72D008F0689 /* Ride along Policy revised.pdf */,
+				01C282841D888FC900110337 /* Rhabdomyolysis.pdf */,
+				01C282851D888FC900110337 /* Sedation guideline.pdf */,
+				01C282861D888FC900110337 /* Seizure  Adult.pdf */,
+				01C282871D888FC900110337 /* Adult Sepsis.pdf */,
+				01C282881D888FC900110337 /* Shock.pdf */,
+				01C282891D888FC900110337 /* Snakebite Protocol.pdf */,
+				01A093C61E24194E00E932D9 /* St Charles Anticoagulation Reversal.pdf */,
+				01C2828A1D888FC900110337 /* Syncope.pdf */,
+				01C2828C1D888FC900110337 /* Therapeutic Hypothermia.pdf */,
+				01C2828D1D888FC900110337 /* Tylenol Overdose.pdf */,
+			);
+			name = Medical;
+			sourceTree = "<group>";
+		};
+		BD3A19401D138C5000A3FF80 /* Articles View */ = {
+			isa = PBXGroup;
+			children = (
+				BD68A04B1D132A6700DF536D /* ArticleTableViewController.swift */,
+				01DFE8DD1D45761800BDCDB1 /* ArticleTableViewCell.swift */,
+				BD68A04D1D132C2900DF536D /* ArticleViewController.swift */,
+			);
+			name = "Articles View";
+			sourceTree = "<group>";
+		};
+		BD3A19411D138C5E00A3FF80 /* Notes Viewer */ = {
+			isa = PBXGroup;
+			children = (
+				BD83CDF21D01F90C004A756C /* DataManager.swift */,
+				BD83CDF61D01F93C004A756C /* NotesTableViewController.swift */,
+				BD83CDF81D01F948004A756C /* NotesViewController.swift */,
+			);
+			name = "Notes Viewer";
+			sourceTree = "<group>";
+		};
+		BD3A19421D138C7600A3FF80 /* Medicine Viewer */ = {
+			isa = PBXGroup;
+			children = (
+				BD83CDF41D01F930004A756C /* MedicinesTableViewCell.swift */,
+				0100106D1E03293900CECCAA /* Medicines.swift */,
+				BD68A04F1D13333600DF536D /* MedicineTableViewController.swift */,
+				BD68A0511D13334B00DF536D /* MedicineViewController.swift */,
+			);
+			name = "Medicine Viewer";
+			sourceTree = "<group>";
+		};
+		BD4363D41D829985008E30FF /* Procedures */ = {
+			isa = PBXGroup;
+			children = (
+				010007A21E037E9200EC0A10 /* ABG Procedure.pdf */,
+				0100079E1E03771200EC0A10 /* Cricothyroidotomy.pdf */,
+				010007A41E037F1900EC0A10 /* Emergent Umbilical Line Insertion.pdf */,
+				0100079A1E03763600EC0A10 /* EZ  I_O.pdf */,
+				01C282651D888FC900110337 /* Escharotomy guideline.pdf */,
+				01C282661D888FC900110337 /* External Jugular Cannulation.pdf */,
+				010007A61E03801200EC0A10 /* Femoral Line Cannulation.pdf */,
+				010007A81E03813700EC0A10 /* Foley Catheter Insertion.pdf */,
+				01C282361D888D5B00110337 /* Multiple Patient Incident.pdf */,
+				BD4363E11D82A672008E30FF /* Pelvic Fracture Stablization.pdf */,
+				BD4363DF1D82A5F9008E30FF /* Open Pneumothorax Procedure.pdf */,
+				010007AC1E03839B00EC0A10 /* Oral Intubation.pdf */,
+				BD4363DD1D829D18008E30FF /* Needle Cricothyroidotomy.pdf */,
+				BD4363D51D829A57008E30FF /* Femoral ABG Procedure .pdf */,
+				010007AE1E03842700EC0A10 /* Tension Pneumothorax.pdf */,
+			);
+			name = Procedures;
+			sourceTree = "<group>";
+		};
+		BD83CDD41D01F87F004A756C = {
+			isa = PBXGroup;
+			children = (
+				BD83CDDF1D01F87F004A756C /* PocketDoc-Airlink */,
+				BD83CDDE1D01F87F004A756C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BD83CDDE1D01F87F004A756C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BD83CDDD1D01F87F004A756C /* PocketDoc-Airlink.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BD83CDDF1D01F87F004A756C /* PocketDoc-Airlink */ = {
+			isa = PBXGroup;
+			children = (
+				9CC45DD925AAB657000D7CF2 /* PocketDoc-Airlink.entitlements */,
+				BD83CDE41D01F880004A756C /* Main.storyboard */,
+				017599B31E94120B008E4C15 /* CalcViewController.swift */,
+				01DFE8DB1D43DFC600BDCDB1 /* ArticleButtonViewController.swift */,
+				BD83CDFC1D01F978004A756C /* ButtonViewController.swift */,
+				01D5101C1D41370A00803366 /* RoundButton.swift */,
+				BD83CDFA1D01F96E004A756C /* AppDelegate.swift */,
+				BD3A19421D138C7600A3FF80 /* Medicine Viewer */,
+				BD3A19411D138C5E00A3FF80 /* Notes Viewer */,
+				BD3A19401D138C5000A3FF80 /* Articles View */,
+				BD68A0481D13266100DF536D /* Airlink.xcdatamodeld */,
+				BD83CDE71D01F880004A756C /* Assets.xcassets */,
+				BD3A19491D14935300A3FF80 /* Header Airlink.png */,
+				BD68A06E1D1372AF00DF536D /* thickLine@2x.png */,
+				BD83CDEC1D01F880004A756C /* Info.plist */,
+				019419531D1AF9B0003A9618 /* LaunchScreen.storyboard */,
+				01EEC4C11D5A5C540064497F /* heli_vert.jpg */,
+				BD68A0591D133B1500DF536D /* pdf List.plist */,
+				BD68A06C1D13548600DF536D /* Meds List.plist */,
+				013B9E6C1DF1FB590063EBD2 /* OB Files */,
+				01C282511D888FB000110337 /* Medical */,
+				01C282381D888F4500110337 /* Trauma Guides */,
+				BD4363D41D829985008E30FF /* Procedures */,
+			);
+			path = "PocketDoc-Airlink";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BD83CDDC1D01F87F004A756C /* PocketDoc-Airlink */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BD83CDEF1D01F880004A756C /* Build configuration list for PBXNativeTarget "PocketDoc-Airlink" */;
+			buildPhases = (
+				BD83CDD91D01F87F004A756C /* Sources */,
+				BD83CDDA1D01F87F004A756C /* Frameworks */,
+				BD83CDDB1D01F87F004A756C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "PocketDoc-Airlink";
+			productName = "PocketDoc-Airlink";
+			productReference = BD83CDDD1D01F87F004A756C /* PocketDoc-Airlink.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BD83CDD51D01F87F004A756C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 0730;
+				LastUpgradeCheck = 2620;
+				ORGANIZATIONNAME = Rod;
+				TargetAttributes = {
+					BD83CDDC1D01F87F004A756C = {
+						CreatedOnToolsVersion = 7.3.1;
+						LastSwiftMigration = 1230;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = BD83CDD81D01F87F004A756C /* Build configuration list for PBXProject "PocketDoc-Airlink" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BD83CDD41D01F87F004A756C;
+			productRefGroup = BD83CDDE1D01F87F004A756C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BD83CDDC1D01F87F004A756C /* PocketDoc-Airlink */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BD83CDDB1D01F87F004A756C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01C282B21D888FC900110337 /* Pediatric DKA Protocol.pdf in Resources */,
+				01C282C11D888FC900110337 /* Seizure  Adult.pdf in Resources */,
+				010007A11E037D7800EC0A10 /* Trauma Orthopedic.pdf in Resources */,
+				01C282941D888FC900110337 /* Aortic Dissection.pdf in Resources */,
+				01C282C81D888FC900110337 /* Tylenol Overdose.pdf in Resources */,
+				01C282BB1D888FC900110337 /* Platelets During Transport.pdf in Resources */,
+				01C282C21D888FC900110337 /* Adult Sepsis.pdf in Resources */,
+				010007A31E037E9200EC0A10 /* ABG Procedure.pdf in Resources */,
+				01C282B41D888FC900110337 /* Pediatric Head Injury.pdf in Resources */,
+				01C282B91D888FC900110337 /* Peds Burn.pdf in Resources */,
+				015AAEDE1E5CB72D008F0689 /* Ride along Policy revised.pdf in Resources */,
+				01C282C41D888FC900110337 /* Snakebite Protocol.pdf in Resources */,
+				01C282A11D888FC900110337 /* External Jugular Cannulation.pdf in Resources */,
+				01C282C31D888FC900110337 /* Shock.pdf in Resources */,
+				01C282A51D888FC900110337 /* Hyperkalemia protocol.pdf in Resources */,
+				01C282A61D888FC900110337 /* Hypertension not related to pregnancy.pdf in Resources */,
+				01C282471D888F6D00110337 /* Blood Transfusion Protocol.pdf in Resources */,
+				01C282AE1D888FC900110337 /* Narcotics and Opiates.pdf in Resources */,
+				BD4363DE1D829D18008E30FF /* Needle Cricothyroidotomy.pdf in Resources */,
+				BD68A06F1D1372AF00DF536D /* thickLine@2x.png in Resources */,
+				01C282AA1D888FC900110337 /* ICH.pdf in Resources */,
+				01C282BF1D888FC900110337 /* Rhabdomyolysis.pdf in Resources */,
+				01EEC4C21D5A5C540064497F /* heli_vert.jpg in Resources */,
+				01C282981D888FC900110337 /* Childbirth Abnormal Delivery.pdf in Resources */,
+				01C282A21D888FC900110337 /* Frostbite.pdf in Resources */,
+				010007A51E037F1900EC0A10 /* Emergent Umbilical Line Insertion.pdf in Resources */,
+				01C2824C1D888F6D00110337 /* Head Injury Protocol.pdf in Resources */,
+				01C2824E1D888F6D00110337 /* Spinal Immobilization-Interfacility.pdf in Resources */,
+				01C282371D888D5B00110337 /* Multiple Patient Incident.pdf in Resources */,
+				01C282B51D888FC900110337 /* Pediatric RSI.pdf in Resources */,
+				01C282921D888FC900110337 /* Altered Mental Status.pdf in Resources */,
+				01C282971D888FC900110337 /* Blood protocol.pdf in Resources */,
+				01C282501D888F6D00110337 /* TXA Bleeding control in the trauma patient.pdf in Resources */,
+				01C282AD1D888FC900110337 /* Mucosal Atomizer Device.pdf in Resources */,
+				01C282A31D888FC900110337 /* General Overdose.pdf in Resources */,
+				01C282AB1D888FC900110337 /* Insulin.pdf in Resources */,
+				01C282951D888FC900110337 /* Asthma - Adult.pdf in Resources */,
+				010007A71E03801200EC0A10 /* Femoral Line Cannulation.pdf in Resources */,
+				01C2829F1D888FC900110337 /* Epiglottis and croup.pdf in Resources */,
+				013B9E701DF1FC280063EBD2 /* revised Preterm Labor.pdf may 2016.pdf in Resources */,
+				01C282BC1D888FC900110337 /* Postpartum Hemorrhage.pdf in Resources */,
+				01C282B71D888FC900110337 /* Pediatric Seizures.pdf in Resources */,
+				015DD1071D920A06002F1D97 /* Adult RSI-new.pdf in Resources */,
+				013B9E6E1DF1FBCA0063EBD2 /* Magnesium Sulfate.pdf in Resources */,
+				01C282A71D888FC900110337 /* Hyperthermia.pdf in Resources */,
+				01C282C71D888FC900110337 /* Therapeutic Hypothermia.pdf in Resources */,
+				010007A91E03813700EC0A10 /* Foley Catheter Insertion.pdf in Resources */,
+				015AAEE81E5CBB34008F0689 /* Revised High Risk OB May 2016.pdf in Resources */,
+				0100079D1E03768100EC0A10 /* Inclusion criteria for burn center transfer.pdf in Resources */,
+				01C282B01D888FC900110337 /* Pediatric Anaphylaxis.pdf in Resources */,
+				01C282911D888FC900110337 /* Air vs ground Algorhithm.pdf in Resources */,
+				01C282B11D888FC900110337 /* Pediatric Asthma.pdf in Resources */,
+				01C2829A1D888FC900110337 /* CVA Stroke one.pdf in Resources */,
+				BD4363E21D82A672008E30FF /* Pelvic Fracture Stablization.pdf in Resources */,
+				01C282C61D888FC900110337 /* Terbutaline Sulfate Protocol.pdf in Resources */,
+				0100079F1E03771200EC0A10 /* Cricothyroidotomy.pdf in Resources */,
+				01C282BA1D888FC900110337 /* PEEP Reccs.pdf in Resources */,
+				015AAEE61E5CB854008F0689 /* Acute Coronary Syndrome.pdf in Resources */,
+				013B9E721DF1FC550063EBD2 /* Maternal General Guidelines.pdf in Resources */,
+				01C282C91D888FC900110337 /* Vaginal Bleeding.pdf in Resources */,
+				BD68A06D1D13548600DF536D /* Meds List.plist in Resources */,
+				0100079B1E03763600EC0A10 /* EZ  I_O.pdf in Resources */,
+				015AAEE21E5CB818008F0689 /* Death in field guideline.pdf in Resources */,
+				01C2829B1D888FC900110337 /* CVA Stroke one(2).pdf in Resources */,
+				01C2824A1D888F6D00110337 /* Facial trauma.pdf in Resources */,
+				BD68A0651D133B1500DF536D /* pdf List.plist in Resources */,
+				01C282C01D888FC900110337 /* Sedation guideline.pdf in Resources */,
+				015AAEE01E5CB7D1008F0689 /* Hazmat Transport.pdf in Resources */,
+				010007AD1E03839B00EC0A10 /* Oral Intubation.pdf in Resources */,
+				01C282BD1D888FC900110337 /* Pregnancy Induced Hypertension.pdf in Resources */,
+				01C282A81D888FC900110337 /* Hypoglycemia.pdf in Resources */,
+				010007AF1E03842700EC0A10 /* Tension Pneumothorax.pdf in Resources */,
+				01C282AC1D888FC900110337 /* Istat Guidelines.pdf in Resources */,
+				015AAEE41E5CB83A008F0689 /* Dangerous patient.pdf in Resources */,
+				BD4363E01D82A5F9008E30FF /* Open Pneumothorax Procedure.pdf in Resources */,
+				BD4363D61D829A57008E30FF /* Femoral ABG Procedure .pdf in Resources */,
+				01C282A01D888FC900110337 /* Escharotomy guideline.pdf in Resources */,
+				BD83CDE81D01F880004A756C /* Assets.xcassets in Resources */,
+				01C282C51D888FC900110337 /* Syncope.pdf in Resources */,
+				BD3A194A1D14935300A3FF80 /* Header Airlink.png in Resources */,
+				01C282AF1D888FC900110337 /* Pediatirc Blood Loss, Shock Protocol.pdf in Resources */,
+				01C282461D888F6D00110337 /* Amputation.pdf in Resources */,
+				01C282961D888FC900110337 /* Blood Products TXA.pdf in Resources */,
+				010D37DA1D8C62A600FEC796 /* Ketamine Guideline.pdf in Resources */,
+				01C2824B1D888F6D00110337 /* General Trauma Management.pdf in Resources */,
+				01C282B31D888FC900110337 /* Pediatric Fluid Maintenance.pdf in Resources */,
+				01C282491D888F6D00110337 /* Eye Trauma.pdf in Resources */,
+				01C2823A1D888F6000110337 /* Abdominal Trauma.pdf in Resources */,
+				01C282931D888FC900110337 /* Anaphylaxis Adult.pdf in Resources */,
+				BD83CDE61D01F880004A756C /* Main.storyboard in Resources */,
+				01C282A91D888FC900110337 /* Hypothermia.pdf in Resources */,
+				01C282BE1D888FC900110337 /* Refusal of care guideline.pdf in Resources */,
+				01C282B61D888FC900110337 /* Pediatric Sedation for Intubated Patients.pdf in Resources */,
+				01C282B81D888FC900110337 /* Pediatric Sepsis, Meningitis.pdf in Resources */,
+				019419541D1AF9B0003A9618 /* LaunchScreen.storyboard in Resources */,
+				01A093C71E24194E00E932D9 /* St Charles Anticoagulation Reversal.pdf in Resources */,
+				01C282531D888FBD00110337 /* DKA adults.pdf in Resources */,
+				01C2824D1D888F6D00110337 /* Spinal Cord Injury.pdf in Resources */,
+				01C282481D888F6D00110337 /* Burn protocol- Adult.pdf in Resources */,
+				01C282991D888FC900110337 /* Childbirth Normal Delivery.pdf in Resources */,
+				01C2828F1D888FC900110337 /* Abdominal Pain not related to pregnancy or trauma.pdf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BD83CDD91D01F87F004A756C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD68A0521D13334B00DF536D /* MedicineViewController.swift in Sources */,
+				BD83CDF51D01F930004A756C /* MedicinesTableViewCell.swift in Sources */,
+				BD83CDF91D01F948004A756C /* NotesViewController.swift in Sources */,
+				0100106E1E03293900CECCAA /* Medicines.swift in Sources */,
+				01DFE8DC1D43DFC600BDCDB1 /* ArticleButtonViewController.swift in Sources */,
+				BD83CDF71D01F93C004A756C /* NotesTableViewController.swift in Sources */,
+				BD83CDFB1D01F96E004A756C /* AppDelegate.swift in Sources */,
+				BD68A04E1D132C2900DF536D /* ArticleViewController.swift in Sources */,
+				01D5101D1D41370A00803366 /* RoundButton.swift in Sources */,
+				BD68A04C1D132A6700DF536D /* ArticleTableViewController.swift in Sources */,
+				01DFE8DE1D45761800BDCDB1 /* ArticleTableViewCell.swift in Sources */,
+				BD83CDFD1D01F978004A756C /* ButtonViewController.swift in Sources */,
+				017599B41E94120B008E4C15 /* CalcViewController.swift in Sources */,
+				BD68A0501D13333600DF536D /* MedicineTableViewController.swift in Sources */,
+				BD83CDF31D01F90C004A756C /* DataManager.swift in Sources */,
+				BD68A04A1D13266100DF536D /* Airlink.xcdatamodeld in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		BD83CDE41D01F880004A756C /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				BD83CDE51D01F880004A756C /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		BD83CDED1D01F880004A756C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BD83CDEE1D01F880004A756C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BD83CDF01D01F880004A756C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-1";
+				CLANG_ENABLE_MODULES = NO;
+				CODE_SIGN_ENTITLEMENTS = "PocketDoc-Airlink/PocketDoc-Airlink.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = "PocketDoc-Airlink/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "net.DNRInnovations.PocketDoc-Airlink";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE = "";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BD83CDF11D01F880004A756C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-1";
+				CLANG_ENABLE_MODULES = NO;
+				CODE_SIGN_ENTITLEMENTS = "PocketDoc-Airlink/PocketDoc-Airlink.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = "PocketDoc-Airlink/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "net.DNRInnovations.PocketDoc-Airlink";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE = "";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BD83CDD81D01F87F004A756C /* Build configuration list for PBXProject "PocketDoc-Airlink" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD83CDED1D01F880004A756C /* Debug */,
+				BD83CDEE1D01F880004A756C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BD83CDEF1D01F880004A756C /* Build configuration list for PBXNativeTarget "PocketDoc-Airlink" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD83CDF01D01F880004A756C /* Debug */,
+				BD83CDF11D01F880004A756C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		BD68A0481D13266100DF536D /* Airlink.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				BD68A0491D13266100DF536D /* Airlink.xcdatamodel */,
+			);
+			currentVersion = BD68A0491D13266100DF536D /* Airlink.xcdatamodel */;
+			path = Airlink.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = BD83CDD51D01F87F004A756C /* Project object */;
+}
