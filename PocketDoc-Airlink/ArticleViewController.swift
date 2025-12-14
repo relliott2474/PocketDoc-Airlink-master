@@ -11,9 +11,10 @@ import WebKit
 
 class ArticleViewController: UIViewController, WKNavigationDelegate {
     var articlePDF = String()
+    //let loadIndicator = UIActivityIndicatorView?
     @IBOutlet weak var pdfWebView: WKWebView!
         
-    @IBOutlet weak var loadIndicator: UIActivityIndicatorView!
+    @IBOutlet weak var loadIndicator: UIActivityIndicatorView?
     
     
     override func viewDidLoad() {
@@ -22,6 +23,7 @@ class ArticleViewController: UIViewController, WKNavigationDelegate {
         self.title = "Article View"
         pdfWebView.navigationDelegate = self
         loadPDF()
+        
     }
     func loadPDF(){
     if let pdf = Bundle.main.url(forResource: articlePDF, withExtension: "pdf", subdirectory: nil, localization: nil)  {
@@ -37,14 +39,14 @@ class ArticleViewController: UIViewController, WKNavigationDelegate {
         // Dispose of any resources that can be recreated.
     }
     func webView(_ webView: WKWebView, didStartProvisionalNavigation navigation: WKNavigation!) {
-        loadIndicator.isHidden = false
-        loadIndicator.startAnimating()
+        loadIndicator?.isHidden = false
+        loadIndicator?.startAnimating()
         print("Webview started Loading")
     }
 
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
-        loadIndicator.isHidden = true
-        loadIndicator.stopAnimating()
+        loadIndicator?.isHidden = true
+        loadIndicator?.stopAnimating()
         print("Webview stopped Loading")
     }
 

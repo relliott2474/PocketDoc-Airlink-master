@@ -103,6 +103,7 @@
 		01DFE8DC1D43DFC600BDCDB1 /* ArticleButtonViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01DFE8DB1D43DFC600BDCDB1 /* ArticleButtonViewController.swift */; };
 		01DFE8DE1D45761800BDCDB1 /* ArticleTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01DFE8DD1D45761800BDCDB1 /* ArticleTableViewCell.swift */; };
 		01EEC4C21D5A5C540064497F /* heli_vert.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 01EEC4C11D5A5C540064497F /* heli_vert.jpg */; };
+		9C87928D2EEEE5AD0000B322 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9C8792882EEEE4A00000B322 /* WebKit.framework */; };
 		BD3A194A1D14935300A3FF80 /* Header Airlink.png in Resources */ = {isa = PBXBuildFile; fileRef = BD3A19491D14935300A3FF80 /* Header Airlink.png */; };
 		BD4363D61D829A57008E30FF /* Femoral ABG Procedure .pdf in Resources */ = {isa = PBXBuildFile; fileRef = BD4363D51D829A57008E30FF /* Femoral ABG Procedure .pdf */; };
 		BD4363DE1D829D18008E30FF /* Needle Cricothyroidotomy.pdf in Resources */ = {isa = PBXBuildFile; fileRef = BD4363DD1D829D18008E30FF /* Needle Cricothyroidotomy.pdf */; };
@@ -223,6 +224,7 @@
 		01DFE8DB1D43DFC600BDCDB1 /* ArticleButtonViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ArticleButtonViewController.swift; sourceTree = "<group>"; };
 		01DFE8DD1D45761800BDCDB1 /* ArticleTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ArticleTableViewCell.swift; sourceTree = "<group>"; };
 		01EEC4C11D5A5C540064497F /* heli_vert.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = heli_vert.jpg; sourceTree = "<group>"; };
+		9C8792882EEEE4A00000B322 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk/System/iOSSupport/System/Library/PrivateFrameworks/WebKit.framework; sourceTree = DEVELOPER_DIR; };
 		9CC45DD925AAB657000D7CF2 /* PocketDoc-Airlink.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "PocketDoc-Airlink.entitlements"; sourceTree = "<group>"; };
 		BD3A19491D14935300A3FF80 /* Header Airlink.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Header Airlink.png"; sourceTree = "<group>"; };
 		BD4363D51D829A57008E30FF /* Femoral ABG Procedure .pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Femoral ABG Procedure .pdf"; sourceTree = "<group>"; };
@@ -254,6 +256,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9C87928D2EEEE5AD0000B322 /* WebKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -359,6 +362,14 @@
 			name = Medical;
 			sourceTree = "<group>";
 		};
+		9C8792872EEEE49F0000B322 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9C8792882EEEE4A00000B322 /* WebKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		BD3A19401D138C5000A3FF80 /* Articles View */ = {
 			isa = PBXGroup;
 			children = (
@@ -416,6 +427,7 @@
 			isa = PBXGroup;
 			children = (
 				BD83CDDF1D01F87F004A756C /* PocketDoc-Airlink */,
+				9C8792872EEEE49F0000B322 /* Frameworks */,
 				BD83CDDE1D01F87F004A756C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -492,7 +504,6 @@
 					BD83CDDC1D01F87F004A756C = {
 						CreatedOnToolsVersion = 7.3.1;
 						LastSwiftMigration = 1230;
-						ProvisioningStyle = Automatic;
 					};
 				};
 			};
@@ -783,24 +794,25 @@
 				CLANG_ENABLE_MODULES = NO;
 				CODE_SIGN_ENTITLEMENTS = "PocketDoc-Airlink/PocketDoc-Airlink.entitlements";
 				CODE_SIGN_IDENTITY = "Apple Development";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 01;
+				DEVELOPMENT_TEAM = 57XC6Y3386;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				INFOPLIST_FILE = "PocketDoc-Airlink/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.medical";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				MARKETING_VERSION = 0.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "net.DNRInnovations.PocketDoc-Airlink";
 				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = "";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "";
 				SUPPORTS_MACCATALYST = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
@@ -816,24 +828,25 @@
 				CLANG_ENABLE_MODULES = NO;
 				CODE_SIGN_ENTITLEMENTS = "PocketDoc-Airlink/PocketDoc-Airlink.entitlements";
 				CODE_SIGN_IDENTITY = "Apple Development";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 01;
+				DEVELOPMENT_TEAM = 57XC6Y3386;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				INFOPLIST_FILE = "PocketDoc-Airlink/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.medical";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				MARKETING_VERSION = 0.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "net.DNRInnovations.PocketDoc-Airlink";
 				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = "";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "";
 				SUPPORTS_MACCATALYST = YES;
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
 				SWIFT_VERSION = 5.0;
